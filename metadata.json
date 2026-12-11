@@ -1,0 +1,6 @@
+{
+  "name": "Voyage AI Travel Planner & Booking",
+  "description": "A premium, responsive, and modern AI-powered travel booking and trip planning platform with personalized itineraries, search controls, and booking flows.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
